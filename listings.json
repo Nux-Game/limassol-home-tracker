@@ -133,5 +133,95 @@
     "detail": "Агентство указывает 80 и 85 м² внутренней площади в разных частях объявления. Точный метраж и путь до пляжа уточнить. Дату заезда уточнить.",
     "url": "https://www.stephensons.eu/property/32722/2-bedroom-apartment-85m2-in-Potamos-Germasoyias-Limassol/",
     "checked": "2026-12-11"
+  },
+  {
+    "id": "baz-6859010",
+    "district": "Agios Tychonas Tourist Area",
+    "price": 1600,
+    "area": 90,
+    "detail": "Около 5 минут пешком до пляжа у Amathus и Four Seasons. Два балкона. Цена действует при прямой аренде у владельца.",
+    "url": "https://www.bazaraki.com/adv/6859010_studio-apartment-to-rent/",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "letsgo-0wo8",
+    "district": "Neapolis",
+    "price": 1500,
+    "area": 95,
+    "detail": "95 м² общей площади. Третий этаж, две ванные, крытая парковка, можно с животными.",
+    "url": "https://home.letsgo.cy/en/l/2-bedroom-apartment-in-neapolis-neapolis-0wo8",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "index-12890574",
+    "district": "Neapolis · Akti Olympion",
+    "price": 1700,
+    "area": 100,
+    "detail": "Напротив пляжа, третий этаж, вид на море. 100 м² общей площади, крытые веранды. Депозит за два месяца.",
+    "url": "https://index.cy/rent/12890574-2-bedroom-apartment-for-rent-in-limassol-neapolis/",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "index-12895375",
+    "district": "Neapolis",
+    "price": 1700,
+    "area": 82,
+    "detail": "82 м² внутри, третий этаж, закрытый комплекс с лифтом. Меблирована и, по объявлению, готова к заезду.",
+    "url": "https://index.cy/rent/12895375-2-bedroom-apartment-for-rent-in-limassol-neapolis/",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "index-12932518",
+    "district": "Neapolis",
+    "price": 1900,
+    "area": 100,
+    "detail": "Пятый этаж возле Berezka. Пляж пешком. Балкон, открытая парковка, можно с животными.",
+    "url": "https://index.cy/rent/12932518-2-bedroom-apartment-for-rent-in-limassol-neapolis/",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "fox-l52149",
+    "district": "Germasogeia Tourist Area",
+    "price": 2200,
+    "area": 90,
+    "detail": "Около 50 м до моря. Пятый этаж, две ванные, веранда. В объявлении указан немедленный заезд.",
+    "url": "https://foxrealty.com.cy/property/L52149/apartment-for-rent-limassol-germasogeia-tourist-area",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "sioferos-5610",
+    "district": "Agios Athanasios · Oval",
+    "price": 2200,
+    "area": 140,
+    "detail": "140 м² крытой площади. Две спальни и дополнительная комната под кабинет, два балкона. До пляжа у Crowne Plaza пешком.",
+    "url": "https://sioferos.com/property-5610/bright-2-1-bedroom-apartment-near-oval/",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "index-12770341",
+    "district": "Agios Ioannis · район марины",
+    "price": 1600,
+    "area": 85,
+    "detail": "85 м² внутри плюс веранда 10 м². Второй этаж, кладовая и крытая парковка. Точный путь до моря уточнить.",
+    "url": "https://index.cy/rent/12770341-2-bedroom-apartment-for-rent-in-limassol-agios-ioannis/",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "index-12904050",
+    "district": "Zakaki · запад города",
+    "price": 1500,
+    "area": 104,
+    "detail": "104 м² крытой площади. Два балкона, мебель, парковка. Рядом с My Mall; пеший маршрут до моря не подтверждён.",
+    "url": "https://index.cy/rent/12904050-2-bedroom-apartment-for-rent-in-limassol-zakaki/",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "cyprusdoor-30434",
+    "district": "Potamos Germasogeias",
+    "price": 1400,
+    "area": 90,
+    "detail": "По публикации, 50 м до моря, новая кухня и крытая парковка. Объявление более раннее, доступность и цену особенно важно перепроверить.",
+    "url": "https://cyprusdoor.com/listing/30434",
+    "checked": "2026-12-11"
   }
 ]
