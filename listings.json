@@ -16,5 +16,122 @@
     "detail": "Напротив отеля Amara. Веранда 30 м², две ванные, около 200 м до моря. Дату заезда нужно уточнить.",
     "url": "https://realdeal.cy/property/12989",
     "checked": "2026-12-11"
+  },
+  {
+    "id": "baz-6852283",
+    "district": "Agios Nikolaos",
+    "price": 1800,
+    "area": 110,
+    "detail": "По объявлению, 500 м до моря и 200 м до городского сада. Большой балкон, две ванные, парковка. Дату заезда уточнить.",
+    "url": "https://www.bazaraki.com/adv/6852283_2-bedroom-apartment-to-rent/",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "fox-l82548",
+    "district": "Pyrgos Tourist Area",
+    "price": 1650,
+    "area": 82,
+    "detail": "До пляжа пешком. В описании 82 м² внутри плюс веранда 8 м²; в шапке указано 90 м². Меблирована, собственная парковка. Дату заезда уточнить.",
+    "url": "https://foxrealty.com.cy/property/L82548/apartment-for-rent-limassol-pyrgos-tourist-area",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "sioferos-6091",
+    "district": "Исторический центр · Molos",
+    "price": 1600,
+    "area": 90,
+    "detail": "После ремонта, четвёртый этаж. Ещё 10 м² балконов. До набережной пешком. Дату заезда уточнить.",
+    "url": "https://sioferos.com/property-6091/prime-location-2-bedroom-fully-renovated-apartment-near-molos-historical-center/",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "baz-6865455",
+    "district": "Neapolis",
+    "price": 2000,
+    "area": 90,
+    "detail": "После ремонта, гостиная с открытой кухней, крытая парковка, боковой вид на море. Дату заезда уточнить.",
+    "url": "https://www.bazaraki.com/el/adv/6865455_2-bedroom-apartment-to-rent/",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "baz-6864397",
+    "district": "Neapolis",
+    "price": 2200,
+    "area": 81,
+    "detail": "У моря, четвёртый этаж, отдельная кухня, балкон и парковка. В объявлении прямо указана долгосрочная аренда. Дату заезда уточнить.",
+    "url": "https://www.bazaraki.com/adv/6864397_2-bedroom-apartment-to-rent/",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "ste-32108",
+    "district": "Potamos Germasogeias",
+    "price": 1900,
+    "area": 88,
+    "detail": "Первый уровень, свой сад и две ванные. 88 м² крытой площади. Около 350 м до пляжа. Дату заезда уточнить.",
+    "url": "https://www.stephensons.eu/property/32108/2-bedroom-apartment-with-a-garden-in-Potamos-germasoyias-Limassol/",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "index-12883837",
+    "district": "Potamos Germasogeias",
+    "price": 2000,
+    "area": 80,
+    "detail": "Первая линия, прямой выход на пляж. 80 м² общей площади, внутреннюю уточнить. Парковка, без лифта. Дату заезда уточнить.",
+    "url": "https://index.cy/rent/12883837-2-bedroom-apartment-for-rent-in-potamos-germasogeias-limassol-district/",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "buysell-8525349",
+    "district": "Potamos Germasogeias",
+    "price": 1800,
+    "area": 89,
+    "detail": "Нижний этаж, 89 м² крытой площади по карточке. Меблирована, до Dasoudi пешком. Дату заезда уточнить.",
+    "url": "https://www.buysellcyprus.com/property-for-rent/limassol/potamos-germasogeias/2-bed-ground-floor-apartment-to-rent-potamos-germasogeias-limassol-8525349.html",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "ste-32805",
+    "district": "Potamos Germasogeias",
+    "price": 2000,
+    "area": 90,
+    "detail": "Третий этаж, около 250 м до пляжа Dasoudi. Дату заезда уточнить.",
+    "url": "https://www.stephensons.eu/property/32805/3rd-floor-2-bedroom-90m2-apartment-in-Potamos-Germasoyias-Limassol/",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "interm-14489",
+    "district": "Agia Triada",
+    "price": 1600,
+    "area": 90,
+    "detail": "Нижний этаж, 90 м² крытой площади. С мебелью и крытой парковкой. До пляжа, по описанию, короткая поездка. Дату заезда уточнить.",
+    "url": "https://www.intermproperties.com/properties/cozy-2-bedroom-ground-floor-apartment-for-rent-in-agia-triada-limassol-2-bedroom-14489",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "index-12892171",
+    "district": "Agia Zoni",
+    "price": 1900,
+    "area": 85,
+    "detail": "До набережной Molos пешком. Меблирована, крытая парковка. В объявлении указан заезд с января 2027.",
+    "url": "https://index.cy/rent/12892171-2-bedroom-apartment-for-rent-in-limassol-agia-zoni/",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "index-11361242",
+    "district": "Katholiki",
+    "price": 1650,
+    "area": 85,
+    "detail": "Центр, третий этаж с лифтом. Расстояние до моря уточнить. Дату заезда уточнить.",
+    "url": "https://index.cy/rent/11361242-2-bedroom-apartment-for-rent-in-limassol-katholiki/",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "ste-32722",
+    "district": "Potamos Germasogeias",
+    "price": 2150,
+    "area": 80,
+    "detail": "Агентство указывает 80 и 85 м² внутренней площади в разных частях объявления. Точный метраж и путь до пляжа уточнить. Дату заезда уточнить.",
+    "url": "https://www.stephensons.eu/property/32722/2-bedroom-apartment-85m2-in-Potamos-Germasoyias-Limassol/",
+    "checked": "2026-12-11"
   }
 ]
