@@ -223,5 +223,32 @@
     "detail": "По публикации, 50 м до моря, новая кухня и крытая парковка. Объявление более раннее, доступность и цену особенно важно перепроверить.",
     "url": "https://cyprusdoor.com/listing/30434",
     "checked": "2026-12-11"
+  },
+  {
+    "id": "baz-6865029",
+    "district": "Agios Nikolaos",
+    "price": 1350,
+    "area": 85,
+    "detail": "По объявлению, заезд сразу. Кухня-гостиная, закрытая веранда, два места для авто. Дом 1980-х. Общие расходы включены; договор от года, меблировка возможна при договоре от двух лет.",
+    "url": "https://www.bazaraki.com/el/adv/6865029_2-bedroom-apartment-to-rent/",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "vivo-78186581",
+    "district": "Agios Nikolaos",
+    "price": 1700,
+    "area": 85,
+    "detail": "85 м² крытой площади. У кольца Agios Nikolaos, третий этаж, мебель, балкон, два парковочных места. Общие расходы включены. Дату заезда и планировку гостиной уточнить.",
+    "url": "https://vivorealty.com.cy/property-78186581/two-bedroom-apartment-in-city-centre-limassol/",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "buysell-9659324",
+    "district": "Neapolis",
+    "price": 1800,
+    "area": 91,
+    "detail": "91 м² крытой площади. До набережной несколько минут пешком. На третьем этаже, гостиная-столовая и крытая веранда. За мебель указана доплата; сумму и дату заезда уточнить.",
+    "url": "https://www.buysellcyprus.com/property-for-rent/limassol/neapolis/2-bed-apartment-to-rent-neapolis-limassol-9659324.html",
+    "checked": "2026-12-11"
   }
 ]
