@@ -72,15 +72,6 @@
     "checked": "2026-12-12"
   },
   {
-    "id": "index-12892171",
-    "district": "Agia Zoni",
-    "price": 1900,
-    "area": 85,
-    "detail": "До набережной Molos пешком. Меблирована, крытая парковка. В объявлении указан заезд с января 2027.",
-    "url": "https://index.cy/rent/12892171-2-bedroom-apartment-for-rent-in-limassol-agia-zoni/",
-    "checked": "2026-12-11"
-  },
-  {
     "id": "index-11361242",
     "district": "Katholiki",
     "price": 1650,
@@ -225,15 +216,6 @@
     "checked": "2026-12-12"
   },
   {
-    "id": "fox-35147",
-    "district": "Neapolis",
-    "price": 1350,
-    "area": 82,
-    "detail": "82 м² внутри плюс крытая веранда 8 м². Две спальни, гостиная-столовая и отдельная кухня. Третий этаж, 500 м до моря. По объявлению заезд сразу. Возможно совпадение с INDEX 12895375 по площади и этажу. Адрес для сверки и февральский заезд уточнить.",
-    "url": "https://foxrealty.eu/cyprus-apartment-to-rent/neapoli-limassol/35147",
-    "checked": "2026-12-11"
-  },
-  {
     "id": "baz-5987500",
     "district": "Agios Tychonas Tourist Area",
     "price": 1750,
@@ -339,6 +321,15 @@
     "area": 115,
     "detail": "Две спальни и гостиная-столовая, второй этаж, с мебелью. В комплексе два бассейна и детская площадка. Координаты 34.70231304, 33.10407806 сверены на карте: со стороны моря от A1. Дату заезда и минимальный срок аренды нужно уточнить.",
     "url": "https://www.bazaraki.com/adv/6899059_2-bedroom-apartment-to-rent/",
+    "checked": "2026-12-12"
+  },
+  {
+    "id": "baz-6896069",
+    "district": "Neapolis · AlphaMega Linopetra",
+    "price": 1400,
+    "area": 90,
+    "detail": "90 м² внутри, две спальни и гостиная, отдельная кухня, два балкона. Третий этаж, с мебелью и лифтом. Ориентир из объявления — AlphaMega Linopetra на Griva Digeni, со стороны моря от A1. Дату заезда и минимальный срок аренды нужно уточнить.",
+    "url": "https://www.bazaraki.com/el/adv/6896069_2-bedroom-apartment-to-rent/",
     "checked": "2026-12-12"
   }
 ]
