@@ -58,7 +58,7 @@
     "district": "Potamos Germasogeias",
     "price": 2000,
     "area": 90,
-    "detail": "Третий этаж, около 250 м до пляжа Dasoudi. Дату заезда уточнить.",
+    "detail": "Третий этаж, ориентиры Papas и пляж Dasoudi. Расположение со стороны моря от A1 сверено по этим ориентирам. Дату заезда уточнить.",
     "url": "https://www.stephensons.eu/property/32805/3rd-floor-2-bedroom-90m2-apartment-in-Potamos-Germasoyias-Limassol/",
     "checked": "2026-12-12"
   },
@@ -133,15 +133,6 @@
     "detail": "Пятый этаж возле Berezka. Пляж пешком. Балкон, открытая парковка, можно с животными.",
     "url": "https://index.cy/rent/12932518-2-bedroom-apartment-for-rent-in-limassol-neapolis/",
     "checked": "2026-12-12"
-  },
-  {
-    "id": "fox-l52149",
-    "district": "Germasogeia Tourist Area",
-    "price": 2200,
-    "area": 90,
-    "detail": "Около 50 м до моря. Пятый этаж, две ванные, веранда. В объявлении указан немедленный заезд. Скидку до €200 нужно обсудить, она не подтверждена.",
-    "url": "https://foxrealty.com.cy/property/L52149/apartment-for-rent-limassol-germasogeia-tourist-area",
-    "checked": "2026-12-11"
   },
   {
     "id": "sioferos-5610",
@@ -243,15 +234,6 @@
     "checked": "2026-12-11"
   },
   {
-    "id": "vivo-2175771",
-    "district": "Potamos Germasogeias",
-    "price": 2000,
-    "area": 86,
-    "detail": "86 м² крытой площади, две спальни и гостиная. Второй этаж, меблирована, комплекс с бассейном и залом. Указан общий сбор €150, периодичность и включение в аренду уточнить. Квартира готова, дату заезда подтвердить.",
-    "url": "https://vivorealty.com.cy/property-2175771/beautiful-2-bedrooms-apartment-on-the-beach/",
-    "checked": "2026-12-12"
-  },
-  {
     "id": "baz-5987500",
     "district": "Agios Tychonas Tourist Area",
     "price": 1750,
@@ -348,6 +330,15 @@
     "area": 85,
     "detail": "Две спальни и гостиная, первый этаж, после ремонта. Долгосрочная аренда от года. Ориентир Papas Supermarket на Panayioti Tsangari сверён по карте, со стороны моря от A1. Дату заезда нужно уточнить. Скидку до €200 нужно обсудить.",
     "url": "https://www.bazaraki.com/adv/6887414_2-bedroom-apartment-to-rent/",
+    "checked": "2026-12-12"
+  },
+  {
+    "id": "baz-6899059",
+    "district": "Germasogeia Tourist Area · Messogios Shore Habitat",
+    "price": 1800,
+    "area": 115,
+    "detail": "Две спальни и гостиная-столовая, второй этаж, с мебелью. В комплексе два бассейна и детская площадка. Координаты 34.70231304, 33.10407806 сверены на карте: со стороны моря от A1. Дату заезда и минимальный срок аренды нужно уточнить.",
+    "url": "https://www.bazaraki.com/adv/6899059_2-bedroom-apartment-to-rent/",
     "checked": "2026-12-12"
   }
 ]
