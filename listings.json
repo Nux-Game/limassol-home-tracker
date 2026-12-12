@@ -1,5 +1,23 @@
 [
   {
+    "id": "baz-6865509",
+    "district": "Agios Tychonas Tourist Area",
+    "price": 1650,
+    "area": 120,
+    "detail": "Две спальни и гостиная-столовая с открытой кухней. Второй этаж, после ремонта, с мебелью, балконом и крытой парковкой. Точка объявления (34.70987, 33.13139) у Amathountos Avenue сверена на OpenStreetMap, со стороны моря от A1. Дату заезда и минимальный срок аренды нужно уточнить.",
+    "url": "https://www.bazaraki.com/adv/6865509_2-bedroom-apartment-to-rent/",
+    "checked": "2026-12-13"
+  },
+  {
+    "id": "baz-6887878",
+    "district": "Agios Tychonas Tourist Area · район White Arches",
+    "price": 1900,
+    "area": 90,
+    "detail": "Две спальни, гостиная-столовая, отдельная кухня и балкон. Четвёртый этаж, с мебелью. По объявлению доступна сейчас. Точка объявления (34.71185, 33.13025) у White Arches сверена на OpenStreetMap, со стороны моря от A1. Точную дату заезда и минимальный срок аренды нужно уточнить.",
+    "url": "https://www.bazaraki.com/adv/6887878_2-bedroom-apartment-to-rent/",
+    "checked": "2026-12-13"
+  },
+  {
     "id": "index-12972932",
     "district": "Germasogeia Tourist Area",
     "price": 2200,
