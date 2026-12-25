@@ -1,5 +1,32 @@
 [
   {
+    "id": "baz-6725902",
+    "district": "Agios Ioannis",
+    "price": 1600,
+    "area": 96,
+    "detail": "Две спальни и гостиная-столовая с открытой кухней. Четвёртый этаж, с мебелью, большим балконом, гостевым туалетом и крытой парковкой. Общие расходы включены. Метка Bazaraki (34.66701, 33.02213) сверена с A1 на OpenStreetMap, со стороны моря. Дату заезда нужно уточнить. Проверено в 01:39 по Кипру.",
+    "url": "https://www.bazaraki.com/adv/6725902_2-bedroom-apartment-to-rent/",
+    "checked": "2026-12-26"
+  },
+  {
+    "id": "baz-6929873",
+    "district": "Kapsalos",
+    "price": 1700,
+    "area": 106,
+    "detail": "Две спальни и гостиная-столовая, две ванные. С мебелью, крытой верандой, парковкой и кладовой. Метка Bazaraki (34.69845, 33.03350) сверена с A1 на OpenStreetMap, со стороны моря. Дату заезда нужно уточнить. Проверено в 01:39 по Кипру.",
+    "url": "https://www.bazaraki.com/adv/6929873_2-bedroom-apartment-to-rent/",
+    "checked": "2026-12-26"
+  },
+  {
+    "id": "baz-6929466",
+    "district": "Chalkoutsa · у Galactica",
+    "price": 1700,
+    "area": 85,
+    "detail": "Две спальни и гостиная с открытой кухней. Четвёртый этаж, с мебелью, ванной, гостевым туалетом, балконами и крытой парковкой. Метка Bazaraki (34.69894, 33.04639) сверена с A1 на OpenStreetMap, со стороны моря. Дату заезда нужно уточнить. Проверено в 01:39 по Кипру.",
+    "url": "https://www.bazaraki.com/adv/6929466_2-bedroom-apartment-to-rent/",
+    "checked": "2026-12-26"
+  },
+  {
     "id": "baz-6878948",
     "district": "Mouttagiaka Tourist Area · Zavos Aqua Park I",
     "price": 1620,
@@ -976,8 +1003,8 @@
     "district": "Neapolis · AlphaMega Linopetra",
     "price": 1400,
     "area": 90,
-    "detail": "90 м² внутри, две спальни и гостиная, отдельная кухня, два балкона. Третий этаж, с мебелью и лифтом. Ориентир из объявления — AlphaMega Linopetra на Griva Digeni, со стороны моря от A1. Дату заезда и минимальный срок аренды нужно уточнить. Проверено в 15:39 по Кипру.",
-    "url": "https://www.bazaraki.com/el/adv/6896069_2-bedroom-apartment-to-rent/",
-    "checked": "2026-12-20"
+    "detail": "90 м² внутри, две спальни и гостиная, отдельная кухня, два балкона. Третий этаж, с мебелью и лифтом. Ориентир из объявления — AlphaMega Linopetra на Griva Digeni, со стороны моря от A1. Дату заезда и минимальный срок аренды нужно уточнить. Действующая карточка Savills CYELIT13966. Проверено в 01:39 по Кипру.",
+    "url": "https://search.savills.com/gi/en/property-detail/cyelit13966",
+    "checked": "2026-12-26"
   }
 ]
